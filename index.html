@@ -53,10 +53,14 @@
       </div>
     </div>
 
-    <!-- Picha halisi ya mradi wa HMC + blueprint inayojichora juu yake.
-         Picha ya jengo lililokamilika ikipatikana, badilisha src na caption hapa chini. -->
-    <figure class="hx-visual">
-      <img src="assets/mradi-2.jpg" alt="Mradi wa HMC unaoendelea, Dar es Salaam" width="1000" height="750">
+    <!-- Picha 5 halisi za miradi ya HMC zinazobadilika (CSS tu, bila JavaScript) + blueprint inayojichora juu yake.
+         Picha za majengo yaliyokamilika zikifika: badilisha src na maandishi ya .hx-caps hapa chini. -->
+    <figure class="hx-visual hx-slides">
+      <div class="hx-slide s1"><img src="assets/mradi-2.jpg" alt="Kuta za matofali na nguzo za nyumba inayojengwa na HMC" width="1000" height="750" decoding="async"></div>
+      <div class="hx-slide s2"><img src="assets/mradi-1.jpg" alt="Mafundi wa HMC wakiweka nondo za sakafu" width="1000" height="750" decoding="async"></div>
+      <div class="hx-slide s3"><img src="assets/mradi-5.jpg" alt="Timu ya HMC ikichimba msingi ikiwa na kofia za usalama" width="1000" height="750" decoding="async"></div>
+      <div class="hx-slide s4"><img src="assets/mradi-3.jpg" alt="Msingi wa jengo na nguzo za nondo" width="1000" height="750" decoding="async"></div>
+      <div class="hx-slide s5"><img src="assets/mradi-4.jpg" alt="Kuta za msingi za matofali zikijengwa" width="1000" height="750" decoding="async"></div>
       <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <line class="draw" x1="40" y1="330" x2="360" y2="330" stroke="#fff" stroke-width="2"/>
         <path class="draw s2" d="M90 330 V170 L200 90 L310 170 V330" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
@@ -75,7 +79,8 @@
         </g>
         <circle class="hv-fill" cx="200" cy="90" r="5" fill="#c8262f"/>
       </svg>
-      <figcaption>&#128205; Mradi unaoendelea &middot; Dar es Salaam</figcaption>
+      <figcaption class="hx-caps"><span class="c1">&#128205; Ujenzi wa kuta na nguzo &middot; Dar es Salaam</span><span class="c2">&#128205; Sakafu na nguzo za chuma &middot; Dar es Salaam</span><span class="c3">&#128205; Timu ya HMC: uchimbaji wa msingi &middot; Dar es Salaam</span><span class="c4">&#128205; Msingi na nguzo imara &middot; Dar es Salaam</span><span class="c5">&#128205; Kuta za msingi kwa matofali &middot; Dar es Salaam</span></figcaption>
+      <div class="hx-progress" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
     </figure>
   </div>
 </section>

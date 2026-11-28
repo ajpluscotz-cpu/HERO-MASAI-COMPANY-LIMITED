@@ -1244,3 +1244,74 @@ footer.site .foot-grid p { margin: 0 0 8px; }
   .sector { border-right: none; border-bottom: 1px solid var(--line); padding: 24px 0; }
   .sector:last-child { border-bottom: none; }
 }
+
+/* =========================================================
+   ======  HERO SLIDESHOW (picha 5 halisi za HMC)  ======
+   Mzunguko wa sekunde 30: kila picha sekunde 6, kufifia laini + "Ken Burns" zoom.
+   CSS tu. Inazimwa kwa prefers-reduced-motion.
+   ========================================================= */
+.hx-slides { --hx-cycle: 30s; }
+.hx-slide { position: absolute; inset: 0; z-index: 0; opacity: 0; animation: hxFade var(--hx-cycle) infinite; }
+.hx-slide img { width: 100%; height: 100%; object-fit: cover; animation: hxZoomA var(--hx-cycle) infinite; transform-origin: 60% 40%; }
+.hx-slide.s2 img, .hx-slide.s4 img { animation-name: hxZoomB; transform-origin: 35% 60%; }
+.hx-slides::after { z-index: 1; }
+.hx-slide.s1, .hx-slide.s1 img, .hx-caps .c1, .hx-progress span:nth-child(1)::after { animation-delay: 0s; }
+.hx-slide.s2, .hx-slide.s2 img, .hx-caps .c2, .hx-progress span:nth-child(2)::after { animation-delay: 6s; }
+.hx-slide.s3, .hx-slide.s3 img, .hx-caps .c3, .hx-progress span:nth-child(3)::after { animation-delay: 12s; }
+.hx-slide.s4, .hx-slide.s4 img, .hx-caps .c4, .hx-progress span:nth-child(4)::after { animation-delay: 18s; }
+.hx-slide.s5, .hx-slide.s5 img, .hx-caps .c5, .hx-progress span:nth-child(5)::after { animation-delay: 24s; }
+/* picha ya kwanza inaonekana mara moja ukurasa unapofunguka */
+.hx-slide.s1 { animation-name: hxFadeFirst; }
+
+@keyframes hxFade {
+  0%   { opacity: 0; }
+  4%   { opacity: 1; }
+  20%  { opacity: 1; }
+  24%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+@keyframes hxFadeFirst {
+  0%   { opacity: 1; }
+  20%  { opacity: 1; }
+  24%  { opacity: 0; }
+  96%  { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes hxZoomA {
+  0%   { transform: scale(1.02) translate(0, 0); }
+  24%  { transform: scale(1.14) translate(-2%, -1.5%); }
+  100% { transform: scale(1.14) translate(-2%, -1.5%); }
+}
+@keyframes hxZoomB {
+  0%   { transform: scale(1.14) translate(2%, 1%); }
+  24%  { transform: scale(1.03) translate(0, 0); }
+  100% { transform: scale(1.03) translate(0, 0); }
+}
+
+/* maelezo ya picha (yanabadilika pamoja na picha) */
+.hx-slides .hx-caps {
+  position: absolute; z-index: 3; left: 18px; right: 18px; bottom: 34px; height: 1.2em;
+  font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase;
+  color: rgba(255,255,255,0.9);
+}
+.hx-caps span { position: absolute; left: 0; top: 0; opacity: 0; white-space: nowrap; animation: hxFade var(--hx-cycle) infinite; }
+.hx-caps .c1 { animation-name: hxFadeFirst; }
+
+/* vipande vya maendeleo chini ya picha */
+.hx-progress { position: absolute; z-index: 3; left: 18px; right: 18px; bottom: 16px; display: flex; gap: 6px; }
+.hx-progress span { flex: 1; height: 2px; background: rgba(255,255,255,0.25); overflow: hidden; }
+.hx-progress span::after {
+  content: ""; display: block; height: 100%; background: var(--red);
+  transform: scaleX(0); transform-origin: left; animation: hxBar var(--hx-cycle) infinite linear;
+}
+@keyframes hxBar {
+  0%      { transform: scaleX(0); }
+  20%     { transform: scaleX(1); }
+  20.01%, 100% { transform: scaleX(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hx-slide, .hx-slide img, .hx-caps span, .hx-progress span::after { animation: none !important; }
+  .hx-slide.s1, .hx-caps .c1 { opacity: 1; }
+  .hx-progress { display: none; }
+}
