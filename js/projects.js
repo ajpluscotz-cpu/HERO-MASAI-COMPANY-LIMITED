@@ -7,59 +7,97 @@
    ========================================================= */
 var HMC_PROJECTS = [
   {
-    id: "ujenzi-nyumba-kisasa",
-    name: "Ujenzi wa Nyumba ya Kisasa",
-    location: "Dar es Salaam",
-    category: "Ujenzi wa Nyumba",
+    id: "nyumba-za-kisasa",
+    name: "Nyumba za Kisasa: Hatua ya Umaliziaji",
+    location: "Tanzania",
+    category: "Ujenzi wa Majengo",
     status: "Inaendelea",
-    image: "assets/mradi-2.jpg",
-    alt: "Kuta za matofali na nguzo za nyumba inayojengwa",
-    summary: "Ujenzi wa kuta na nguzo kwa matofali bora, ukifuata mchoro uliopangwa hatua kwa hatua.",
+    image: "assets/hmc-nyumba-umaliziaji.jpg",
+    alt: "Nyumba za kisasa za HMC zikiwa kwenye hatua ya umaliziaji",
+    summary: "Nyumba za makazi kwenye hatua ya umaliziaji: rangi ya nje, milango, madirisha na ngazi za mbele.",
+    gallery: ["assets/hmc-nyumba-rangi.jpg"],
     featured: true
+  },
+  {
+    id: "jengo-la-ghorofa",
+    name: "Jengo la Ghorofa: Fremu na Slab ya Juu",
+    location: "Tanzania",
+    category: "Ujenzi wa Majengo",
+    status: "Inaendelea",
+    image: "assets/hmc-ghorofa-fremu.jpg",
+    alt: "Jengo la ghorofa la HMC likiwa na formwork ya slab ya juu, na mafundi wakipokea nondo",
+    summary: "Kuta na nguzo za ghorofa, formwork ya slab ya juu, na nondo zikipokelewa kwenye site.",
+    focus: "center 35%",
+    featured: true
+  },
+  {
+    id: "kuta-na-nguzo",
+    name: "Kuta na Nguzo za Jengo",
+    location: "Tanzania",
+    category: "Ujenzi wa Majengo",
+    status: "Inaendelea",
+    image: "assets/hmc-kuta-nguzo.jpg",
+    alt: "Kuta za matofali za jengo la HMC na nguzo ndani ya formwork",
+    summary: "Kuta za matofali zimepanda pamoja na nguzo za zege ndani ya formwork, tayari kwa hatua inayofuata.",
+    featured: true
+  },
+  {
+    id: "msingi-hadi-kuta",
+    name: "Jengo Ndani ya Uzio: Msingi hadi Kuta",
+    location: "Tanzania",
+    category: "Ujenzi wa Majengo",
+    status: "Inaendelea",
+    image: "assets/hmc-slab-machweo.jpg",
+    alt: "Slab ya chini ya jengo la HMC na mafundi wakianza kuta wakati wa jioni",
+    summary: "Msingi na slab ya chini zimekamilika, kuta zinapanda, na mchanga unafikishwa site kwa tipa.",
+    gallery: ["assets/hmc-slab-kuta.jpg", "assets/hmc-kuta-mafundi.jpg", "assets/hmc-mchanga-tipa.jpg"],
+    featured: false
+  },
+  {
+    id: "msingi-na-nguzo",
+    name: "Msingi na Nguzo za Ukuta",
+    location: "Tanzania",
+    category: "Misingi",
+    status: "Inaendelea",
+    image: "assets/hmc-nguzo-machweo.jpg",
+    alt: "Nguzo za nondo zilizosimikwa kwenye msingi kwa kufuata kamba",
+    summary: "Kupima na kuweka alama, kuchimba msingi, na kusimika footing na nguzo za nondo kwa kufuata kamba.",
+    gallery: ["assets/hmc-footing-nondo.jpg", "assets/hmc-msingi-alama.jpg"],
+    featured: false
+  },
+  {
+    id: "paving-blocks",
+    name: "Kuweka Paving Blocks",
+    location: "Tanzania",
+    category: "Paving Blocks",
+    status: "Inaendelea",
+    image: "assets/hmc-paving.jpg",
+    alt: "Tipa ikimwaga mchanga wa msingi wa paving, na paving blocks pembeni",
+    summary: "Maandalizi ya eneo la paving: mchanga wa msingi unafikishwa, na paving blocks ziko tayari kupangwa.",
+    focus: "center 60%",
+    featured: false
   },
   {
     id: "sakafu-nguzo-chuma",
     name: "Sakafu & Nguzo za Chuma",
     location: "Dar es Salaam",
-    category: "Ujenzi wa Nyumba",
+    category: "Ujenzi wa Majengo",
     status: "Inaendelea",
     image: "assets/mradi-1.jpg",
     alt: "Mafundi wakiweka nondo za sakafu (slab)",
     summary: "Uwekaji wa nondo na maandalizi ya sakafu (slab) kwa usahihi wa kiufundi na usimamizi wa karibu.",
-    featured: true
-  },
-  {
-    id: "msingi-nguzo-imara",
-    name: "Msingi & Nguzo Imara",
-    location: "Dar es Salaam",
-    category: "Ujenzi wa Nyumba",
-    status: "Inaendelea",
-    image: "assets/mradi-3.jpg",
-    alt: "Msingi wa jengo na nguzo za nondo",
-    summary: "Ujenzi wa msingi wa kuaminika pamoja na nguzo za nondo, msingi wa jengo lenye nguvu.",
-    featured: false
-  },
-  {
-    id: "kuta-za-msingi",
-    name: "Kuta za Msingi kwa Matofali",
-    location: "Dar es Salaam",
-    category: "Ujenzi wa Nyumba",
-    status: "Inaendelea",
-    image: "assets/mradi-4.jpg",
-    alt: "Kuta za msingi za matofali na nguzo zikijengwa",
-    summary: "Ujenzi wa kuta za msingi kwa matofali na maandalizi ya nguzo, kazi ikiendelea hatua kwa hatua.",
     featured: false
   },
   {
     id: "uchimbaji-msingi",
     name: "Uchimbaji & Maandalizi ya Msingi",
     location: "Dar es Salaam",
-    category: "Ujenzi wa Nyumba",
+    category: "Misingi",
     status: "Inaendelea",
     image: "assets/mradi-5.jpg",
     alt: "Timu ya mafundi wa HMC wakichimba msingi wakiwa na kofia za usalama",
     summary: "Timu yetu ya mafundi ikishughulika na uchimbaji na uwekaji wa msingi kwa usalama na umakini.",
-    featured: true
+    featured: false
   }
 ];
 
@@ -83,7 +121,8 @@ var HMC_PROJECTS = [
     return (
       '<article class="proj-card reveal d' + ((i % 3) + 1) + '" id="' + esc(p.id) + '">' +
         '<a href="' + esc(imgHref) + '" class="proj-img"' + imgAttrs + '>' +
-          '<img src="' + esc(p.image) + '" alt="' + esc(p.alt) + '" width="1000" height="750" loading="lazy">' +
+          '<img src="' + esc(p.image) + '" alt="' + esc(p.alt) + '" loading="lazy" decoding="async"' + (p.focus ? ' style="object-position:' + esc(p.focus) + '"' : '') + '>' +
+          (p.gallery && p.gallery.length ? '<span class="proj-count">&#128247; ' + (p.gallery.length + 1) + '</span>' : '') +
           '<span class="proj-num">' + num + '</span>' +
         '</a>' +
         '<div class="proj-body">' +
@@ -94,6 +133,11 @@ var HMC_PROJECTS = [
             '<span>&#128205; ' + esc(p.location) + '</span>' +
             '<span class="proj-tag ' + (done ? "complete" : "done") + '">' + esc(p.status) + '</span>' +
           '</div>' +
+          (mode === "all" && p.gallery && p.gallery.length
+            ? '<div class="proj-thumbs">' + p.gallery.map(function (g) {
+                return '<a href="' + esc(g) + '" target="_blank" rel="noopener"><img src="' + esc(g) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async"></a>';
+              }).join("") + '</div>'
+            : '') +
           button +
         '</div>' +
       '</article>'
