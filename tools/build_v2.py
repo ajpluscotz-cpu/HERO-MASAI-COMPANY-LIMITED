@@ -13,7 +13,7 @@ REPO = Path(sys.argv[1] if len(sys.argv) > 1 else ".")
 OUT = REPO / "mpya"
 
 PHONE_TEL = "+255754769757"
-PHONE = "0754 769 757"
+PHONE = "+255 754 769 757"
 WA = "https://wa.me/255754769757"
 EMAIL = "info@heromasai.co.tz"
 
@@ -431,7 +431,7 @@ def build_wasiliana():
           </div>
           <div class="field">
             <label for="f-phone" data-en="Phone number">Namba ya simu</label>
-            <input type="tel" id="f-phone" name="phone" autocomplete="tel" required placeholder="0712 345 678" data-en-ph="0712 345 678">
+            <input type="tel" id="f-phone" name="phone" autocomplete="tel" required placeholder="+255 712 345 678" data-en-ph="+255 712 345 678">
           </div>
         </div>
         <div class="field">
@@ -459,7 +459,7 @@ def build_wasiliana():
 """ % ("\n".join(c_html), opts, svg("wa"), svg("pin"))
     ACTIVE[0] = "wasiliana"
     return page("Wasiliana | Hero Masai Company Ltd", "Contact | Hero Masai Company Ltd",
-                "Wasiliana na Hero Masai Company Ltd: simu/WhatsApp 0754 769 757, info@heromasai.co.tz, Masaiti – Tegeta, Dar es Salaam.",
+                "Wasiliana na Hero Masai Company Ltd: simu/WhatsApp +255 754 769 757, info@heromasai.co.tz, Masaiti – Tegeta, Dar es Salaam.",
                 body, '<script src="../js/v2.js"></script>')
 
 

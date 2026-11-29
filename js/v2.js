@@ -6,7 +6,7 @@
   // Kurasa za v2 ziko ndani ya folda (mfano /mpya/), kwa hiyo picha za miradi zinahitaji "../"
   var base = document.body.getAttribute("data-base") || "../";
   var LANG_KEY = "hmc_lang";
-  var WA_NUMBER = "255754769757"; // 0754 769 757
+  var WA_NUMBER = "255754769757"; // +255 754 769 757
 
   var TEXT = {
     sw: {

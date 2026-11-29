@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", function () {
         ".\n\nUjumbe: " + message +
         "\n\nNamba yangu ya simu: " + phone;
 
-      var waNumber = "255754769757"; // 0754 769 757
+      var waNumber = "255754769757"; // +255 754 769 757
       var url = "https://wa.me/" + waNumber + "?text=" + encodeURIComponent(text);
       window.open(url, "_blank");
       form.reset();
