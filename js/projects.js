@@ -8,6 +8,9 @@
 var HMC_PROJECTS = [
   {
     id: "nyumba-za-kisasa",
+    name_en: "Modern Homes: Finishing Stage",
+    category_en: "Building Construction",
+    alt_en: "Modern HMC homes at the finishing stage",
     name: "Nyumba za Kisasa: Hatua ya Umaliziaji",
     location: "Tanzania",
     category: "Ujenzi wa Majengo",
@@ -20,6 +23,9 @@ var HMC_PROJECTS = [
   },
   {
     id: "jengo-la-ghorofa",
+    name_en: "Multi-storey Building: Frame and Upper Slab",
+    category_en: "Building Construction",
+    alt_en: "HMC multi-storey building with upper-slab formwork while steel is delivered",
     name: "Jengo la Ghorofa: Fremu na Slab ya Juu",
     location: "Tanzania",
     category: "Ujenzi wa Majengo",
@@ -32,6 +38,9 @@ var HMC_PROJECTS = [
   },
   {
     id: "kuta-na-nguzo",
+    name_en: "Building Walls and Columns",
+    category_en: "Building Construction",
+    alt_en: "HMC block walls with concrete columns in formwork",
     name: "Kuta na Nguzo za Jengo",
     location: "Tanzania",
     category: "Ujenzi wa Majengo",
@@ -43,6 +52,9 @@ var HMC_PROJECTS = [
   },
   {
     id: "msingi-hadi-kuta",
+    name_en: "Walled Compound Building: Foundation to Walls",
+    category_en: "Building Construction",
+    alt_en: "Ground slab of an HMC building with masons starting the walls at dusk",
     name: "Jengo Ndani ya Uzio: Msingi hadi Kuta",
     location: "Tanzania",
     category: "Ujenzi wa Majengo",
@@ -55,6 +67,9 @@ var HMC_PROJECTS = [
   },
   {
     id: "msingi-na-nguzo",
+    name_en: "Wall Foundations and Columns",
+    category_en: "Foundations",
+    alt_en: "Steel column cages set into the foundation along a string line",
     name: "Msingi na Nguzo za Ukuta",
     location: "Tanzania",
     category: "Misingi",
@@ -67,6 +82,9 @@ var HMC_PROJECTS = [
   },
   {
     id: "paving-blocks",
+    name_en: "Paving Blocks Installation",
+    category_en: "Paving Blocks",
+    alt_en: "Tipper delivering bedding sand with paving blocks ready to lay",
     name: "Kuweka Paving Blocks",
     location: "Tanzania",
     category: "Paving Blocks",
@@ -79,6 +97,9 @@ var HMC_PROJECTS = [
   },
   {
     id: "sakafu-nguzo-chuma",
+    name_en: "Slab & Steel Columns",
+    category_en: "Building Construction",
+    alt_en: "Workers fixing slab reinforcement",
     name: "Sakafu & Nguzo za Chuma",
     location: "Dar es Salaam",
     category: "Ujenzi wa Majengo",
@@ -90,6 +111,9 @@ var HMC_PROJECTS = [
   },
   {
     id: "uchimbaji-msingi",
+    name_en: "Excavation & Foundation Preparation",
+    category_en: "Foundations",
+    alt_en: "HMC team digging foundations wearing hard hats",
     name: "Uchimbaji & Maandalizi ya Msingi",
     location: "Dar es Salaam",
     category: "Misingi",
