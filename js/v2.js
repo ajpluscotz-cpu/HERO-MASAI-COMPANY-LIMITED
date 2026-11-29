@@ -59,6 +59,11 @@
       if (!el.hasAttribute("data-sw")) el.setAttribute("data-sw", el.innerHTML);
       el.innerHTML = lang === "en" ? el.getAttribute("data-en") : el.getAttribute("data-sw");
     });
+    // Maelezo ya picha (alt) kwa lugha mbili
+    document.querySelectorAll("[data-en-alt]").forEach(function (el) {
+      if (!el.hasAttribute("data-sw-alt")) el.setAttribute("data-sw-alt", el.getAttribute("alt") || "");
+      el.setAttribute("alt", lang === "en" ? el.getAttribute("data-en-alt") : el.getAttribute("data-sw-alt"));
+    });
     document.documentElement.lang = lang;
     document.title = TEXT[lang].title;
     langBtns.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false"); });
