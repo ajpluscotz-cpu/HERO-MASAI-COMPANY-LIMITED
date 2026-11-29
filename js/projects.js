@@ -18,6 +18,7 @@ var HMC_PROJECTS = [
     image: "assets/hmc-nyumba-umaliziaji.jpg",
     alt: "Nyumba za kisasa za HMC zikiwa kwenye hatua ya umaliziaji",
     summary: "Nyumba za makazi kwenye hatua ya umaliziaji: rangi ya nje, milango, madirisha na ngazi za mbele.",
+    summary_en: "Homes at the finishing stage: exterior paint, doors, windows and front steps.",
     gallery: ["assets/hmc-nyumba-rangi.jpg"],
     featured: true
   },
@@ -33,6 +34,7 @@ var HMC_PROJECTS = [
     image: "assets/hmc-ghorofa-fremu.jpg",
     alt: "Jengo la ghorofa la HMC likiwa na formwork ya slab ya juu, na mafundi wakipokea nondo",
     summary: "Kuta na nguzo za ghorofa, formwork ya slab ya juu, na nondo zikipokelewa kwenye site.",
+    summary_en: "Storey walls and columns, upper-slab formwork, and steel being delivered to site.",
     focus: "center 35%",
     featured: true
   },
@@ -48,6 +50,7 @@ var HMC_PROJECTS = [
     image: "assets/hmc-kuta-nguzo.jpg",
     alt: "Kuta za matofali za jengo la HMC na nguzo ndani ya formwork",
     summary: "Kuta za matofali zimepanda pamoja na nguzo za zege ndani ya formwork, tayari kwa hatua inayofuata.",
+    summary_en: "Block walls rising together with concrete columns in formwork, ready for the next stage.",
     featured: true
   },
   {
@@ -62,6 +65,7 @@ var HMC_PROJECTS = [
     image: "assets/hmc-slab-machweo.jpg",
     alt: "Slab ya chini ya jengo la HMC na mafundi wakianza kuta wakati wa jioni",
     summary: "Msingi na slab ya chini zimekamilika, kuta zinapanda, na mchanga unafikishwa site kwa tipa.",
+    summary_en: "Foundation and ground slab complete, walls going up, and sand delivered to site by tipper.",
     gallery: ["assets/hmc-slab-kuta.jpg", "assets/hmc-kuta-mafundi.jpg", "assets/hmc-mchanga-tipa.jpg"],
     featured: false
   },
@@ -77,6 +81,7 @@ var HMC_PROJECTS = [
     image: "assets/hmc-nguzo-machweo.jpg",
     alt: "Nguzo za nondo zilizosimikwa kwenye msingi kwa kufuata kamba",
     summary: "Kupima na kuweka alama, kuchimba msingi, na kusimika footing na nguzo za nondo kwa kufuata kamba.",
+    summary_en: "Setting out, digging the foundation, and fixing footings and steel column cages along a string line.",
     gallery: ["assets/hmc-footing-nondo.jpg", "assets/hmc-msingi-alama.jpg"],
     featured: false
   },
@@ -92,6 +97,7 @@ var HMC_PROJECTS = [
     image: "assets/hmc-paving.jpg",
     alt: "Tipa ikimwaga mchanga wa msingi wa paving, na paving blocks pembeni",
     summary: "Maandalizi ya eneo la paving: mchanga wa msingi unafikishwa, na paving blocks ziko tayari kupangwa.",
+    summary_en: "Preparing the paving area: bedding sand delivered and paving blocks ready to lay.",
     focus: "center 60%",
     featured: false
   },
@@ -107,6 +113,7 @@ var HMC_PROJECTS = [
     image: "assets/mradi-1.jpg",
     alt: "Mafundi wakiweka nondo za sakafu (slab)",
     summary: "Uwekaji wa nondo na maandalizi ya sakafu (slab) kwa usahihi wa kiufundi na usimamizi wa karibu.",
+    summary_en: "Fixing slab reinforcement and preparing the floor slab with technical accuracy and close supervision.",
     featured: false
   },
   {
@@ -121,6 +128,7 @@ var HMC_PROJECTS = [
     image: "assets/mradi-5.jpg",
     alt: "Timu ya mafundi wa HMC wakichimba msingi wakiwa na kofia za usalama",
     summary: "Timu yetu ya mafundi ikishughulika na uchimbaji na uwekaji wa msingi kwa usalama na umakini.",
+    summary_en: "Our team excavating and laying foundations with safety and care.",
     featured: false
   }
 ];
