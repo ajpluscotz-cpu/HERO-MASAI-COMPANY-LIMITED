@@ -32,9 +32,16 @@
   </div>
 </header>
 
-<!-- ================= 2. HERO ================= -->
-<section class="hx">
-  <div class="wrap hx-grid">
+<!-- ================= 2. HERO (video ya upana kamili, kama Bechtel) ================= -->
+<!-- Video: picha halisi za miradi ya HMC (assets/video). 720p kwa simu, 1080p kwa kompyuta. -->
+<section class="hx hx-video-hero">
+  <div class="hx-media" aria-hidden="true">
+    <video class="hx-bg-video" autoplay muted loop playsinline preload="auto" poster="assets/video/hmc-hero-poster.jpg">
+      <source src="assets/video/hmc-hero-720.mp4" type="video/mp4" media="(max-width: 900px)">
+      <source src="assets/video/hmc-hero-1080.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="wrap">
     <div class="hx-text">
       <p class="eyebrow">Hero Masai Company Ltd &middot; Dar es Salaam</p>
       <h1>
@@ -52,36 +59,10 @@
         <div><strong>Bure</strong>Quotation ya mwanzo</div>
       </div>
     </div>
-
-    <!-- Picha 5 halisi za miradi ya HMC zinazobadilika (CSS tu, bila JavaScript) + blueprint inayojichora juu yake.
-         Kubadilisha picha: badilisha src hapa na maandishi yanayolingana ndani ya .hx-caps. -->
-    <figure class="hx-visual hx-slides">
-      <div class="hx-slide s1"><img src="assets/hmc-kuta-nguzo.jpg" alt="Kuta za matofali za jengo la HMC na nguzo ndani ya formwork" width="1800" height="1350" decoding="async"></div>
-      <div class="hx-slide s2"><img src="assets/hmc-nyumba-rangi.jpg" alt="Nyumba ya kisasa ya HMC ikipakwa rangi, hatua ya umaliziaji" width="1200" height="1600" decoding="async"></div>
-      <div class="hx-slide s3"><img src="assets/hmc-slab-machweo.jpg" alt="Slab ya chini ya jengo la HMC na mafundi kazini wakati wa jioni" width="1800" height="1350" decoding="async"></div>
-      <div class="hx-slide s4"><img src="assets/hmc-ghorofa-fremu.jpg" alt="Jengo la ghorofa la HMC likiwa na formwork ya slab ya juu" width="1004" height="1600" decoding="async" style="object-position:center 35%"></div>
-      <div class="hx-slide s5"><img src="assets/hmc-nguzo-machweo.jpg" alt="Nguzo za nondo zilizosimikwa kwenye msingi kwa kufuata kamba" width="1200" height="1600" decoding="async"></div>
-      <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <line class="draw" x1="40" y1="330" x2="360" y2="330" stroke="#fff" stroke-width="2"/>
-        <path class="draw s2" d="M90 330 V170 L200 90 L310 170 V330" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
-        <path class="draw s2" d="M70 184 L200 84 L330 184" stroke="#c8262f" stroke-width="3" stroke-linecap="round"/>
-        <path class="draw s3" d="M178 330 V250 H222 V330" stroke="#fff" stroke-width="2.5"/>
-        <rect class="draw s3" x="115" y="225" width="42" height="42" stroke="#fff" stroke-width="2"/>
-        <rect class="draw s3" x="243" y="225" width="42" height="42" stroke="#fff" stroke-width="2"/>
-        <rect class="win-light" x="119" y="229" width="34" height="34" fill="rgba(200,38,47,0)"/>
-        <rect class="win-light w2" x="247" y="229" width="34" height="34" fill="rgba(200,38,47,0)"/>
-        <rect class="win-light w3" x="182" y="254" width="36" height="40" fill="rgba(200,38,47,0)"/>
-        <g class="crane-arm">
-          <path class="draw s2" d="M300 330 V60 H210" stroke="#fff" stroke-width="2.5"/>
-          <line class="draw s3" x1="300" y1="60" x2="345" y2="95" stroke="#fff" stroke-width="2"/>
-          <line class="draw s3" x1="240" y1="60" x2="240" y2="110" stroke="#c8262f" stroke-width="2"/>
-          <rect x="232" y="108" width="16" height="12" fill="#c8262f" class="hv-fill"/>
-        </g>
-        <circle class="hv-fill" cx="200" cy="90" r="5" fill="#c8262f"/>
-      </svg>
-      <figcaption class="hx-caps"><span class="c1">Kuta na nguzo za jengo</span><span class="c2">Nyumba za kisasa: hatua ya umaliziaji</span><span class="c3">Msingi na slab: jioni kwenye site</span><span class="c4">Jengo la ghorofa: fremu na slab</span><span class="c5">Nguzo na msingi wa ukuta</span></figcaption>
-      <div class="hx-progress" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-    </figure>
+  </div>
+  <div class="hx-video-meta">
+    <span class="hx-video-cap">Picha halisi za miradi ya HMC</span>
+    <button class="hx-video-toggle" type="button" aria-label="Simamisha video" aria-pressed="false"></button>
   </div>
 </section>
 

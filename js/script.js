@@ -109,3 +109,36 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 });
+
+/* Hero video: kitufe cha kusimamisha/kucheza, na kuheshimu "reduce motion" na "data saver" */
+(function () {
+  var video = document.querySelector(".hx-bg-video");
+  if (!video) return;
+  var btn = document.querySelector(".hx-video-toggle");
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var saveData = navigator.connection && navigator.connection.saveData;
+
+  function setState(playing) {
+    if (!btn) return;
+    btn.classList.toggle("is-paused", !playing);
+    btn.setAttribute("aria-pressed", playing ? "false" : "true");
+    btn.setAttribute("aria-label", playing ? "Simamisha video" : "Cheza video");
+  }
+
+  if (reduce || saveData) {
+    video.removeAttribute("autoplay");
+    if (saveData) video.preload = "none";
+    video.pause();
+    setState(false);
+  } else {
+    var p = video.play();
+    if (p && p.catch) p.catch(function () { setState(false); });
+  }
+
+  if (btn) {
+    btn.addEventListener("click", function () {
+      if (video.paused) { video.play(); setState(true); }
+      else { video.pause(); setState(false); }
+    });
+  }
+})();

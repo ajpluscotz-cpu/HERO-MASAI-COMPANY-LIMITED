@@ -1329,3 +1329,57 @@ footer.site .foot-grid p { margin: 0 0 8px; }
 .proj-thumbs a { display: block; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 2px; }
 .proj-thumbs img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
 .proj-thumbs a:hover img { transform: scale(1.06); }
+
+/* =========================================================
+   ======  HERO YA VIDEO (upana kamili, mtindo wa Bechtel)  ======
+   Video kimya inayojirudia nyuma ya maandishi; kivuli cha navy kinahakikisha
+   maandishi yanasomeka. Kitufe cha kusimamisha kipo kwa ajili ya ufikivu.
+   ========================================================= */
+.hx-video-hero {
+  min-height: min(92vh, 880px); display: flex; align-items: center;
+  padding: 96px 0 88px; background: var(--navy-dark);
+}
+.hx-media { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
+.hx-bg-video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hx-media::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgba(12,34,64,0.92) 0%, rgba(12,34,64,0.80) 34%, rgba(12,34,64,0.42) 66%, rgba(12,34,64,0.22) 100%),
+    linear-gradient(0deg, rgba(12,34,64,0.85) 0%, rgba(12,34,64,0) 34%);
+}
+.hx-video-hero::before { z-index: 1; opacity: 0.55; }
+.hx-video-hero .wrap { position: relative; z-index: 2; width: 100%; }
+.hx-video-hero .hx-text { max-width: 660px; }
+.hx-video-hero h1 { font-size: clamp(2.5rem, 5vw, 4.2rem); }
+.hx-video-hero .hx-facts { margin-top: 40px; }
+.hx-video-hero .hx-lead { font-size: 1.2rem; color: rgba(255,255,255,0.85); }
+
+.hx-video-meta {
+  position: absolute; z-index: 3; right: 108px; bottom: 28px; /* nafasi kwa kitufe cha WhatsApp */
+  display: flex; align-items: center; gap: 14px;
+}
+.hx-video-cap {
+  font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em;
+  text-transform: uppercase; color: rgba(255,255,255,0.7);
+}
+.hx-video-toggle {
+  width: 40px; height: 40px; border-radius: 50%; cursor: pointer;
+  border: 1.5px solid rgba(255,255,255,0.55); background: rgba(12,34,64,0.35);
+  color: #fff; font-size: 0.8rem; line-height: 1; display: flex; align-items: center; justify-content: center;
+  transition: background .2s ease, border-color .2s ease;
+}
+.hx-video-toggle::before { content: "\275A\275A"; letter-spacing: -0.1em; }
+.hx-video-toggle.is-paused::before { content: "\25B6"; letter-spacing: 0; padding-left: 2px; }
+.hx-video-toggle:hover { background: var(--red); border-color: var(--red); }
+.hx-video-toggle:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+@media (max-width: 900px) {
+  .hx-media::after {
+    background: linear-gradient(180deg, rgba(12,34,64,0.55) 0%, rgba(12,34,64,0.78) 45%, rgba(12,34,64,0.94) 100%);
+  }
+}
+@media (max-width: 640px) {
+  .hx-video-hero { min-height: 86vh; padding: 88px 0 88px; }
+  .hx-video-cap { display: none; }
+  .hx-video-meta { right: auto; left: 20px; bottom: 20px; }
+}
